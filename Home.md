@@ -1,1 +1,2 @@
-Welcome to the area wiki!
+# Git命令
+https://git-scm.com/doc
